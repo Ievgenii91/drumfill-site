@@ -17,6 +17,7 @@ on:
       - "*.png"
       - "fills/**"
       - "assets/**"
+      - "locales/**"
   workflow_dispatch:
 
 permissions:
@@ -50,7 +51,7 @@ jobs:
           if ((${#files[@]})); then
             cp -- "${files[@]}" _site/
           fi
-          for dir in fills assets; do
+          for dir in fills assets locales; do
             if [ -d "$dir" ]; then
               cp -R "$dir" _site/
             fi
