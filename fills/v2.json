@@ -1,4 +1,5 @@
 {
+  "catalogVersion": 2,
   "fills": [
     {
       "attribution": "Latin — 6/8 bell feel as tom triplets over kick",
@@ -1799,6 +1800,186 @@
       "name": "Weckl Around the Kit",
       "timeSignature": "fourFour",
       "tokens": "SNR_R+ TM1_L SNR_R TM1_L / TM2_R+ FTM_L TM2_R FTM_L / SNR_R+ TM1_L TM2_R FTM_L / FTM_R+ TM2_L TM1_R SNR_L"
+    },
+    {
+      "attribution": "Practice Pad — RLRL RLRL RLRL RLRL",
+      "barCount": 1,
+      "bpm": 80,
+      "isFree": true,
+      "name": "Pad: Single Stroke Roll",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R+ SNR_L SNR_R SNR_L / SNR_R+ SNR_L SNR_R SNR_L / SNR_R+ SNR_L SNR_R SNR_L / SNR_R+ SNR_L SNR_R SNR_L"
+    },
+    {
+      "attribution": "Practice Pad — RLR L·· LRL R··",
+      "barCount": 1,
+      "bpm": 90,
+      "isFree": true,
+      "name": "Pad: Single Stroke Four",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R+ SNR_L SNR_R / SNR_L+ . . / SNR_L+ SNR_R SNR_L / SNR_R+ . ."
+    },
+    {
+      "attribution": "Practice Pad — RLR LRL R·· ···",
+      "barCount": 1,
+      "bpm": 90,
+      "isFree": true,
+      "name": "Pad: Single Stroke Seven",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R+ SNR_L SNR_R / SNR_L SNR_R SNR_L / SNR_R+ . . / . . ."
+    },
+    {
+      "attribution": "Practice Pad — RRR LLL RRR LLL",
+      "barCount": 1,
+      "bpm": 90,
+      "isFree": true,
+      "name": "Pad: Triple Stroke Roll",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R+ SNR_R SNR_R / SNR_L+ SNR_L SNR_L / SNR_R+ SNR_R SNR_R / SNR_L+ SNR_L SNR_L"
+    },
+    {
+      "attribution": "Practice Pad — RRLL R··· LLRR L···",
+      "barCount": 1,
+      "bpm": 80,
+      "isFree": true,
+      "name": "Pad: Five Stroke Roll",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R SNR_R SNR_L SNR_L / SNR_R+ . . . / SNR_L SNR_L SNR_R SNR_R / SNR_L+ . . ."
+    },
+    {
+      "attribution": "Practice Pad — RLLR RL·· LRRL LR··",
+      "barCount": 1,
+      "bpm": 80,
+      "isFree": true,
+      "name": "Pad: Six Stroke Roll",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R+ SNR_L SNR_L SNR_R / SNR_R SNR_L+ . . / SNR_L+ SNR_R SNR_R SNR_L / SNR_L SNR_R+ . ."
+    },
+    {
+      "attribution": "Practice Pad — RRLL RRL· LLRR LLR·",
+      "barCount": 1,
+      "bpm": 80,
+      "isFree": true,
+      "name": "Pad: Seven Stroke Roll",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R SNR_R SNR_L SNR_L / SNR_R SNR_R SNR_L+ . / SNR_L SNR_L SNR_R SNR_R / SNR_L SNR_L SNR_R+ ."
+    },
+    {
+      "attribution": "Practice Pad — RRLL RRLL R··· ····",
+      "barCount": 1,
+      "bpm": 80,
+      "isFree": true,
+      "name": "Pad: Nine Stroke Roll",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R SNR_R SNR_L SNR_L / SNR_R SNR_R SNR_L SNR_L / SNR_R+ . . . / . . . ."
+    },
+    {
+      "attribution": "Practice Pad — RRLL RRLL RL·· ····",
+      "barCount": 1,
+      "bpm": 80,
+      "isFree": true,
+      "name": "Pad: Ten Stroke Roll",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R SNR_R SNR_L SNR_L / SNR_R SNR_R SNR_L SNR_L / SNR_R+ SNR_L+ . . / . . . ."
+    },
+    {
+      "attribution": "Practice Pad — RRLL RRLL RRL· ····",
+      "barCount": 1,
+      "bpm": 80,
+      "isFree": true,
+      "name": "Pad: Eleven Stroke Roll",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R SNR_R SNR_L SNR_L / SNR_R SNR_R SNR_L SNR_L / SNR_R SNR_R SNR_L+ . / . . . ."
+    },
+    {
+      "attribution": "Practice Pad — RRLL RRLL RRLL R···",
+      "barCount": 1,
+      "bpm": 80,
+      "isFree": true,
+      "name": "Pad: Thirteen Stroke Roll",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R SNR_R SNR_L SNR_L / SNR_R SNR_R SNR_L SNR_L / SNR_R SNR_R SNR_L SNR_L / SNR_R+ . . ."
+    },
+    {
+      "attribution": "Practice Pad — RRLL RRLL RRLL RRL·",
+      "barCount": 1,
+      "bpm": 80,
+      "isFree": true,
+      "name": "Pad: Fifteen Stroke Roll",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R SNR_R SNR_L SNR_L / SNR_R SNR_R SNR_L SNR_L / SNR_R SNR_R SNR_L SNR_L / SNR_R SNR_R SNR_L+ ."
+    },
+    {
+      "attribution": "Practice Pad — RLRL RLRR LRLR LRLL",
+      "barCount": 1,
+      "bpm": 80,
+      "isFree": true,
+      "name": "Pad: Triple Paradiddle",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R+ SNR_L SNR_R SNR_L / SNR_R SNR_L SNR_R SNR_R / SNR_L+ SNR_R SNR_L SNR_R / SNR_L SNR_R SNR_L SNR_L"
+    },
+    {
+      "attribution": "Practice Pad — RLR RLL LRL LRR",
+      "barCount": 1,
+      "bpm": 90,
+      "isFree": true,
+      "name": "Pad: Paradiddle-Diddle",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R+ SNR_L SNR_R / SNR_R SNR_L SNR_L / SNR_L+ SNR_R SNR_L / SNR_L SNR_R SNR_R"
+    },
+    {
+      "attribution": "Practice Pad — RLLR LRRL RLLR LRRL",
+      "barCount": 1,
+      "bpm": 80,
+      "isFree": true,
+      "name": "Pad: Inverted Paradiddle",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R+ SNR_L SNR_L SNR_R / SNR_L+ SNR_R SNR_R SNR_L / SNR_R+ SNR_L SNR_L SNR_R / SNR_L+ SNR_R SNR_R SNR_L"
+    },
+    {
+      "attribution": "Practice Pad — RRLR LLRL RRLR LLRL",
+      "barCount": 1,
+      "bpm": 80,
+      "isFree": true,
+      "name": "Pad: Reverse Paradiddle",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R+ SNR_R SNR_L SNR_R / SNR_L+ SNR_L SNR_R SNR_L / SNR_R+ SNR_R SNR_L SNR_R / SNR_L+ SNR_L SNR_R SNR_L"
+    },
+    {
+      "attribution": "Practice Pad — RLRL LRLR RLRL LRLR",
+      "barCount": 1,
+      "bpm": 80,
+      "isFree": true,
+      "name": "Pad: Outward Paradiddle",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R+ SNR_L SNR_R SNR_L / SNR_L+ SNR_R SNR_L SNR_R / SNR_R+ SNR_L SNR_R SNR_L / SNR_L+ SNR_R SNR_L SNR_R"
+    },
+    {
+      "attribution": "Practice Pad — RLR LRL RLR LRL",
+      "barCount": 1,
+      "bpm": 90,
+      "isFree": true,
+      "name": "Pad: Single Stroke Triplets",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R+ SNR_L SNR_R / SNR_L+ SNR_R SNR_L / SNR_R+ SNR_L SNR_R / SNR_L+ SNR_R SNR_L"
+    },
+    {
+      "attribution": "Practice Pad — RRL LRR LLR RLL",
+      "barCount": 1,
+      "bpm": 90,
+      "isFree": true,
+      "name": "Pad: Double Stroke Triplets",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R+ SNR_R SNR_L / SNR_L+ SNR_R SNR_R / SNR_L+ SNR_L SNR_R / SNR_R+ SNR_L SNR_L"
+    },
+    {
+      "attribution": "Practice Pad — RRL LLR RRL LLR",
+      "barCount": 1,
+      "bpm": 90,
+      "isFree": true,
+      "name": "Pad: Triplet Doubles and Singles",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R+ SNR_R SNR_L / SNR_L+ SNR_L SNR_R / SNR_R+ SNR_R SNR_L / SNR_L+ SNR_L SNR_R"
     }
   ],
   "schemaVersion": 2
