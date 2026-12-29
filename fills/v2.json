@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 2,
+  "catalogVersion": 3,
   "fills": [
     {
       "attribution": "Latin — 6/8 bell feel as tom triplets over kick",
@@ -1980,6 +1980,114 @@
       "name": "Pad: Triplet Doubles and Singles",
       "timeSignature": "fourFour",
       "tokens": "SNR_R+ SNR_R SNR_L / SNR_L+ SNR_L SNR_R / SNR_R+ SNR_R SNR_L / SNR_L+ SNR_L SNR_R"
+    },
+    {
+      "attribution": "Practice Pad — 1/4 → 1/8 → triplet → 1/16 · R LR LRL RLRL",
+      "barCount": 1,
+      "bpm": 65,
+      "isFree": true,
+      "name": "Pad: Singles Ladder",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R+ / SNR_L+ SNR_R / SNR_L+ SNR_R SNR_L / SNR_R+ SNR_L SNR_R SNR_L"
+    },
+    {
+      "attribution": "Practice Pad — 1/16 → triplet → 1/8 → 1/4 · LRLR LRL RL R",
+      "barCount": 1,
+      "bpm": 65,
+      "isFree": true,
+      "name": "Pad: Singles Reverse Ladder",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_L+ SNR_R SNR_L SNR_R / SNR_L+ SNR_R SNR_L / SNR_R+ SNR_L / SNR_R+"
+    },
+    {
+      "attribution": "Practice Pad — 1/8 → 1/8 → 1/16 → 1/16 · RL RL RLRL RLRL",
+      "barCount": 1,
+      "bpm": 75,
+      "isFree": true,
+      "name": "Pad: Eighth to Sixteenth Singles",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R+ SNR_L / SNR_R+ SNR_L / SNR_R+ SNR_L SNR_R SNR_L / SNR_R+ SNR_L SNR_R SNR_L"
+    },
+    {
+      "attribution": "Practice Pad — 1/8 → 1/16 → 1/8 → 1/16 · LR LRLR LR LRLR",
+      "barCount": 1,
+      "bpm": 75,
+      "isFree": true,
+      "name": "Pad: Left Lead Speed Bursts",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_L+ SNR_R / SNR_L+ SNR_R SNR_L SNR_R / SNR_L+ SNR_R / SNR_L+ SNR_R SNR_L SNR_R"
+    },
+    {
+      "attribution": "Practice Pad — 1/8 → triplet → 1/8 → triplet · RL RLR LR LRL",
+      "barCount": 1,
+      "bpm": 70,
+      "isFree": true,
+      "name": "Pad: Eighth to Triplet Singles",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R+ SNR_L / SNR_R+ SNR_L SNR_R / SNR_L+ SNR_R / SNR_L+ SNR_R SNR_L"
+    },
+    {
+      "attribution": "Practice Pad — triplet → 1/16 → triplet → 1/16 · RLR LRLR LRL RLRL",
+      "barCount": 1,
+      "bpm": 65,
+      "isFree": true,
+      "name": "Pad: Triplet to Sixteenth Singles",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R+ SNR_L SNR_R / SNR_L+ SNR_R SNR_L SNR_R / SNR_L+ SNR_R SNR_L / SNR_R+ SNR_L SNR_R SNR_L"
+    },
+    {
+      "attribution": "Practice Pad — 1/8 → 1/8 → 1/16 → 1/16 · RR LL RRLL RRLL",
+      "barCount": 1,
+      "bpm": 70,
+      "isFree": true,
+      "name": "Pad: Double Stroke Gear Shift",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R+ SNR_R / SNR_L+ SNR_L / SNR_R+ SNR_R SNR_L SNR_L / SNR_R+ SNR_R SNR_L SNR_L"
+    },
+    {
+      "attribution": "Practice Pad — triplet → triplet → 1/16 → 1/8 · LLR RLL RRLL RR",
+      "barCount": 1,
+      "bpm": 65,
+      "isFree": true,
+      "name": "Pad: Left Lead Triplet Doubles",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_L+ SNR_L SNR_R / SNR_R+ SNR_L SNR_L / SNR_R+ SNR_R SNR_L SNR_L / SNR_R+ SNR_R"
+    },
+    {
+      "attribution": "Practice Pad — 1/8 → 1/8 → 1/16 → 1/16 · RL RL RLRR LRLL",
+      "barCount": 1,
+      "bpm": 70,
+      "isFree": true,
+      "name": "Pad: Paradiddle Burst",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R+ SNR_L / SNR_R+ SNR_L / SNR_R+ SNR_L SNR_R SNR_R / SNR_L+ SNR_R SNR_L SNR_L"
+    },
+    {
+      "attribution": "Practice Pad — 1/8 → 1/8 → 1/16 → 1/16 · LR LR LRRL RLLR",
+      "barCount": 1,
+      "bpm": 70,
+      "isFree": true,
+      "name": "Pad: Inverted Paradiddle Burst",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_L+ SNR_R / SNR_L+ SNR_R / SNR_L+ SNR_R SNR_R SNR_L / SNR_R+ SNR_L SNR_L SNR_R"
+    },
+    {
+      "attribution": "Practice Pad — 1/16 → 1/4 → 1/16 → 1/4 · RRLL R LLRR L",
+      "barCount": 1,
+      "bpm": 75,
+      "isFree": true,
+      "name": "Pad: Five Stroke Release",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R+ SNR_R SNR_L SNR_L / SNR_R+ / SNR_L+ SNR_L SNR_R SNR_R / SNR_L+"
+    },
+    {
+      "attribution": "Practice Pad — triplet → triplet → 1/16 → 1/8 · RLL RRL LRRL LR",
+      "barCount": 1,
+      "bpm": 65,
+      "isFree": true,
+      "name": "Pad: Six Stroke Relay",
+      "timeSignature": "fourFour",
+      "tokens": "SNR_R+ SNR_L SNR_L / SNR_R SNR_R SNR_L+ / SNR_L+ SNR_R SNR_R SNR_L / SNR_L SNR_R+"
     }
   ],
   "schemaVersion": 2
